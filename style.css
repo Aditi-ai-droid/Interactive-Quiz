@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px 20px;
+}
+
+.quiz-container {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,#667eea,#764ba2);
+    transition: width 0.4s ease;
+}
+
+.timer {
+    text-align: right;
+    font-weight: bold;
+    color: #e63946;
+    margin-bottom: 25px;
+}
+
+.question {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+}
+
+.question:not(:last-child) {
+    border-bottom: 1px solid #eee;
+}
+
+.question p {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #ddd;
+}
+
+label:hover {
+    background-color: #f4f6ff;
+}
+
+input[type="radio"] {
+    accent-color: #667eea;
+}
+
+input[type="radio"]:checked + span {
+    color: #764ba2;
+    font-weight: bold;
+}
+
+.submit-btn {
+    display: block;
+    margin: 30px auto 0;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: scale(1.05);
+}
+
+#result {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    background: #eef2ff;
+    border: 1px solid #667eea;
+}
+
+@media (max-width: 768px) {
+    .quiz-container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+}
